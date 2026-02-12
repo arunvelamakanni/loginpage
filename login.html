@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Domino's Login</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Top left logo bar */
+.header {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+}
+
+.header img {
+    width: 180px;   /* big logo */
+}
+
+/* Page background */
+body {
+    background: linear-gradient(120deg, #0a4fa3, #e31837);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Login box */
+.container {
+    background: white;
+    padding: 40px;
+    width: 360px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h2 {
+    color: #0a4fa3;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    font-size: 14px;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #0a4fa3;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #083d82;
+}
+
+.link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.link a {
+    color: #e31837;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Big logo at top left -->
+<div class="header">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Dominos_pizza_logo.svg"
+         alt="Dominos Logo">
+</div>
+
+<div class="container">
+    <h2>Login</h2>
+
+    <form action="index.html">
+        <div class="input-group">
+            <label>Email or Mobile</label>
+            <input type="text" placeholder="Enter email or mobile" required>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" placeholder="Enter password" required>
+        </div>
+
+        <button type="submit">Sign In</button>
+    </form>
+
+    <div class="link">
+        Don’t have an account?
+        <a href="index.html">Sign up</a>
+    </div>
+</div>
+
+</body>
+</html>
